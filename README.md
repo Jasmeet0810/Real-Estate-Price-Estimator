@@ -1,39 +1,48 @@
-Real Estate Price Estimator
-A simple Linear Regression model to predict real estate prices based on square footage and number of rooms. Built with pandas, scikit-learn, and seaborn, and fully runnable in Google Colab.
+# 🏡 Real Estate Price Prediction using Linear Regression
 
-Project Structure
-real-estate-price-estimator/
-├── real_estate_data.csv       # Sample dataset
-├── price_estimator.ipynb      # Jupyter notebook (Colab-ready)
-├── README.md                  # Project documentation
+This project demonstrates a basic linear regression model built with **scikit-learn** to predict house prices based on features like square footage and number of rooms. The model achieves near-perfect performance on synthetic data and includes data visualization, correlation analysis, training/testing, and prediction.
 
-Features
-Clean dataset with square footage, room count, and prices
-Trains a Linear Regression model using scikit-learn
-Evaluates model with R², MSE, RMSE, and MAE
-Predicts price for new data inputs
-Includes visualizations (scatter, pairplot, heatmap)
-100% accuracy on clean dataset; noise can be added for realism
+---
 
-Requirements
-Python 3.x
-pandas, numpy, matplotlib, seaborn, scikit-learn
-Can be run directly in Google Colab (no setup needed)
+## 📌 Features
 
-How to Use
-Clone the repo or download the notebook
-Open price_estimator.ipynb in Google Colab
-Run each cell step-by-step
-Edit inputs to predict prices for new houses
+- Predicts house price from:
+  - `square_footage`
+  - `num_rooms`
+- Generates a synthetic dataset and saves it as a CSV
+- Includes:
+  - Data visualization (pair plots, heatmaps)
+  - Train-test split and evaluation
+  - Metrics: MSE, RMSE, MAE, R² Score
+  - Actual vs Predicted price plot
+- Built using: `pandas`, `scikit-learn`, `matplotlib`, `seaborn`
 
-Example Output
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+git clone https://github.com/yourusername/real-estate-price-prediction.git
+cd real-estate-price-prediction
+
+2. Install Dependencies
+pip install -r requirements.txt
+
+4. Run the Notebook
+Use Jupyter or Google Colab to open:
+real_estate_price_model.ipynb
+
+📊 Example Output
+Model Coefficients: [200.0, ≈0] (price grows linearly with square footage)
+Metrics:
 R² Score: 1.00
-MSE: 0.00
-RMSE: 0.00
-MAE: 0.00
-Predicted Price: $430,000.00
+MSE / RMSE / MAE: 0.00 (on clean synthetic data)
 
-To-Do / Extensions
-Add real-world data (e.g., from Zillow, Kaggle)
-Introduce location, year built, or other features
-Deploy as a web app using Streamlit or Flask
+Prediction:
+Predicted price for 2100 sqft, 4 rooms: $420,000
+
+📈 Visualizations
+Pair plots to explore feature relationships
+Correlation heatmap
+Actual vs Predicted Price Scatter Plot
+
+📬 Contact
+For questions, feel free to open an issue or reach out via GitHub.
